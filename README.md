@@ -1,6 +1,8 @@
 
 # Cye
 
+⚠️Unfortunately, the project is on pause.⚠️
+
 Cye is a general-purpose imperative procedural programming language,
 replicating the semantics of C and getting rid of its backwards compatibility.
 
